@@ -1,0 +1,10 @@
+numpy==1.24.4
+tweepy
+pandas
+spacy
+textblob
+transformers
+torch
+geopandas
+supabase
+python-dotenv 
